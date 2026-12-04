@@ -34,11 +34,24 @@ void count_zeros() {
     (void)zeros;
 }
 
+void sum_odds() {
+    int acc = 0;
+    for (int i = 1; i <= 10; ++i) {
+        if (i % 2 != 0) acc += i;
+    }
+    (void)acc;
+}
+
+void shift_right() {
+    unsigned int n = 256u;
+    unsigned int shifted = n >> 3;
+    (void)shifted;
+}
+
 extern "C" int quiet_marble();
-extern "C" void verdant_marble();
-extern "C" void quiet_vale();
-extern "C" void frost_prism();
-extern "C" void serene_maple();
+extern "C" void calm_fjord();
+extern "C" void quiet_maple();
+extern "C" void brisk_beacon();
 
 int main() {
     count_down();
@@ -46,9 +59,10 @@ int main() {
     shift_left();
     factorial_sum();
     count_zeros();
-    verdant_marble();
-    quiet_vale();
-    frost_prism();
-    serene_maple();
+    sum_odds();
+    shift_right();
+    calm_fjord();
+    quiet_maple();
+    brisk_beacon();
     return quiet_marble();
 }
