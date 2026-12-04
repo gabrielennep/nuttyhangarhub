@@ -48,10 +48,27 @@ void shift_right() {
     (void)shifted;
 }
 
+void digit_product() {
+    int n = 2345;
+    int product = 1;
+    while (n > 0) {
+        product *= (n % 10);
+        n /= 10;
+    }
+    (void)product;
+}
+
+void square_value() {
+    int x = 12;
+    int square = x * x;
+    (void)square;
+}
+
 extern "C" int quiet_marble();
-extern "C" void calm_fjord();
-extern "C" void quiet_maple();
-extern "C" void brisk_beacon();
+extern "C" void lunar_orbit();
+extern "C" void frost_orbit();
+extern "C" void clever_spruce();
+extern "C" void clever_ripple();
 
 int main() {
     count_down();
@@ -61,8 +78,11 @@ int main() {
     count_zeros();
     sum_odds();
     shift_right();
-    calm_fjord();
-    quiet_maple();
-    brisk_beacon();
+    digit_product();
+    square_value();
+    lunar_orbit();
+    frost_orbit();
+    clever_spruce();
+    clever_ripple();
     return quiet_marble();
 }
